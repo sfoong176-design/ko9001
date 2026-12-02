@@ -1,0 +1,240 @@
+index.html
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- ================================================================= -->
+    <!-- 💡 [인천시 하수구 막힘] - 해당 폴더에 맞게 아래 2개 값을 수정하세요 -->
+    <!-- 예: 강남구 페이지 -> TARGET_REGION: "인천시", PAGE_URL: "https://sfoong176-design.github.io/gangnam/" -->
+    <!-- ================================================================= -->
+    <title>인천시 하수구 막힘 하수도 배관 막힘 뻥 뚫는 업체 | 24시 긴급출동</title>
+    <meta name="description" content="강남구 하수도 배관 막힘 뻥 뚫는 업체. 전지역 싱크대·배수구 역류 완벽 해결. 24시 긴급출동 30분 도착, 고압세척 및 배관내시경 기반 정밀 통수 전문 마스터입니다.">
+    <meta name="keywords" content="강남구 하수도 배관 막힘 뻥 뚫는 업체, 강남구하수구막힘, 배수구뚫음, 싱크대역류, 24시출동, 하수도고압세척, 변기막힘, 하수구막힘">
+    
+    <!-- [대표 URL canonical] 자바스크립트 없이 정적으로 지정해야 네이버가 정상 수집합니다 -->
+    <link rel="canonical" href="https://sfoong176-design.github.io/gangnam/">
+    
+    <!-- [Open Graph] -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="강남구 하수도 배관 막힘 뻥 뚫는 업체 | 24시 긴급출동">
+    <meta property="og:description" content="강남구 하수도 배관 막힘 뻥 뚫는 업체. 전지역 싱크대·배수구 역류 완벽 해결. 24시 긴급출동 30분 도착.">
+    <meta property="og:url" content="https://sfoong176-design.github.io/gangnam/">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80">
+    
+    <!-- [네이버 & 구글 소유권 검증] -->
+    <meta name="naver-site-verification" content="52df341c2c4d96d5b3ae59cf8e9ba08d575cd80d">
+    <meta name="google-site-verification" content="google077783705afc157f">
+    <meta name="robots" content="index, follow">
+
+    <!-- FontAwesome & CSS External -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Malgun Gothic', dotum, sans-serif; }
+        body { background-color: #f7fafc; color: #2d3748; line-height: 1.8; padding-bottom: 90px; }
+        header { background: linear-gradient(135deg, #0b3c5d, #328cc1); color: white; text-align: center; padding: 55px 20px; }
+        header .badge { background-color: #f5a623; color: #fff; padding: 6px 18px; font-weight: bold; border-radius: 20px; font-size: 0.95rem; display: inline-block; margin-bottom: 12px; box-shadow: 0 2px 5px rgba(0,0,0,0.2); }
+        header h1 { font-size: 2.2rem; margin-bottom: 12px; word-break: keep-all; font-weight: 800; }
+        header p { font-size: 1.2rem; opacity: 0.95; }
+        
+        .container { max-width: 900px; margin: 25px auto; padding: 0 20px; }
+        .card { background: white; border-radius: 12px; padding: 35px; margin-bottom: 25px; box-shadow: 0 4px 20px rgba(0,0,0,0.044); }
+        .card h2 { font-size: 1.55rem; color: #0b3c5d; margin-bottom: 22px; border-bottom: 2px solid #edf2f7; padding-bottom: 12px; text-align: center; font-weight: 700; }
+        
+        .top-guide-banner { position: relative; width: 100%; aspect-ratio: 9 / 16; max-height: 750px; background: linear-gradient(135deg, #07263d, #1a4a6e); border-radius: 12px; overflow: hidden; margin-bottom: 25px; box-shadow: 0 10px 25px rgba(0,0,0,0.15); display: flex; flex-direction: column; justify-content: space-between; padding: 40px 25px; color: white; text-align: center; }
+        .top-guide-banner .bg-img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.25; z-index: 1; }
+        .top-guide-banner .content-inner { position: relative; z-index: 2; height: 100%; display: flex; flex-direction: column; justify-content: space-between; align-items: center; }
+        .banner-title-box h3 { font-size: clamp(1.8rem, 6vw, 2.6rem); font-weight: 900; color: #ecc94b; text-shadow: 2px 2px 10px rgba(0,0,0,0.8); letter-spacing: -1px; line-height: 1.3; margin-bottom: 10px; }
+        .banner-title-box p { font-size: clamp(0.95rem, 3.5vw, 1.2rem); font-weight: bold; opacity: 0.9; text-shadow: 1px 1px 5px rgba(0,0,0,0.8); }
+        .work-tags-container { width: 100%; display: flex; flex-direction: column; gap: 15px; margin: auto 0; }
+        .work-tag-row { background: rgba(255, 255, 255, 0.12); backdrop-filter: blur(5px); border: 2px solid rgba(255, 255, 255, 0.2); border-radius: 10px; padding: 18px; display: flex; align-items: center; gap: 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.3); }
+        .work-tag-row i { font-size: clamp(2rem, 7vw, 2.8rem); color: #ecc94b; width: 50px; text-align: center; }
+        .work-tag-row .tag-text { text-align: left; }
+        .work-tag-row .tag-text strong { font-size: clamp(1.4rem, 5vw, 2rem); font-weight: 900; display: block; color: white; line-height: 1.2; }
+        .work-tag-row .tag-text span { font-size: clamp(0.85rem, 3vw, 1rem); color: #cbd5e0; font-weight: bold; }
+        .banner-footer-box { width: 100%; }
+        .banner-footer-box .emergency-badge { background-color: #e53e3e; color: white; padding: 10px 20px; font-size: clamp(1.1rem, 4vw, 1.4rem); font-weight: 800; border-radius: 30px; display: inline-flex; align-items: center; gap: 10px; box-shadow: 0 4px 15px rgba(229, 62, 62, 0.4); text-decoration: none; width: 100%; justify-content: center; }
+        
+        .contact-channels { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 10px; }
+        .channel-btn { display: flex; align-items: center; justify-content: center; gap: 10px; text-decoration: none; font-size: 1.15rem; font-weight: bold; padding: 16px; border-radius: 50px; text-align: center; }
+        .btn-phone { grid-column: span 2; background: linear-gradient(to right, #d32f2f, #f44336); color: white; font-size: 1.45rem; box-shadow: 0 5px 15px rgba(244, 67, 54, 0.4); }
+        .btn-kakao { background-color: #fee500; color: #191919; box-shadow: 0 5px 15px rgba(254, 229, 0, 0.3); }
+        
+        .description-text { text-align: justify; font-size: 1.05rem; color: #4a5568; word-break: keep-all; }
+        .description-text p { margin-bottom: 22px; text-indent: 10px; }
+        .highlight { font-weight: bold; color: #e53e3e; }
+        .info-feature-box { background-color: #f8fafc; padding: 20px; border-radius: 8px; font-size: 1rem; color: #2b6cb0; border: 1px dashed #2b6cb0; margin: 15px 0 25px 0; text-align: center; }
+        .info-feature-box ul { list-style: none; display: flex; justify-content: space-around; flex-wrap: wrap; gap: 10px; font-weight: bold; }
+        
+        .hashtag-container { margin-top: 30px; padding-top: 15px; border-top: 1px dashed #e2e8f0; font-size: 0.95rem; color: #718096; line-height: 2; word-break: keep-all; }
+        .hashtag-container span { color: #3182ce; font-weight: 600; margin-right: 8px; display: inline-block; }
+        
+        .sms-form-group { margin-bottom: 16px; text-align: left; }
+        .sms-form-group label { display: block; font-weight: bold; margin-bottom: 6px; color: #4a5568; font-size: 0.95rem; }
+        .sms-form-group label span { color: #e53e3e; }
+        .sms-input, .sms-textarea { width: 100%; padding: 12px 16px; border: 1px solid #cbd5e0; border-radius: 8px; font-size: 1rem; color: #2d3748; }
+        .sms-textarea { resize: vertical; min-height: 90px; }
+        .privacy-box { background-color: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px 15px; margin-bottom: 16px; display: flex; gap: 10px; }
+        .btn-submit-sms { width: 100%; background: linear-gradient(135deg, #d32f2f, #f44336); color: white; border: none; padding: 16px; font-size: 1.2rem; font-weight: bold; border-radius: 8px; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 10px; }
+        
+        .price-table-wrapper { width: 100%; overflow-x: auto; margin-top: 15px; border: 1px solid #edf2f7; border-radius: 8px; }
+        .price-table { width: 100%; border-collapse: collapse; text-align: left; font-size: 0.95rem; }
+        .price-table th { background-color: #0b3c5d; color: white; padding: 14px 16px; font-weight: bold; }
+        .price-table td { padding: 14px 16px; border-bottom: 1px solid #edf2f7; color: #4a5568; }
+        
+        .map-wrapper { position: relative; width: 100%; border-radius: 8px; overflow: hidden; background-color: #e2e8f0; }
+        .seo-keyword-matrix { background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 20px; margin-top: 25px; }
+        .seo-keyword-list { display: flex; flex-wrap: wrap; gap: 8px; }
+        .seo-keyword-list span { font-size: 0.85rem; color: #4a5568; background-color: #f7fafc; border: 1px solid #edf2f7; padding: 4px 8px; border-radius: 4px; }
+        
+        .sticky-phone-bar { position: fixed; bottom: 0; left: 0; width: 100%; background-color: #1a202c; color: white; display: flex; justify-content: space-between; align-items: center; padding: 12px 25px; z-index: 9999; }
+        .sticky-btn-group { display: flex; gap: 8px; }
+        .sticky-btn-group a { text-decoration: none; padding: 10px 16px; font-weight: bold; border-radius: 30px; font-size: 0.95rem; }
+        .sticky-call { background-color: #e53e3e; color: white; }
+        .sticky-kakao { background-color: #fee500; color: #191919; }
+        
+        footer { text-align: center; padding: 40px 20px; color: #718096; font-size: 0.95rem; background-color: #fff; border-top: 1px solid #edf2f7; }
+    </style>
+</head>
+<body>
+    
+    <header>
+        <div class="badge"><i class="fa-solid fa-bolt"></i> 24시 긴급 출동 야간·새벽 대기</div>
+        <h1>강남구 하수도 배관 막힘 뻥 뚫는 업체</h1>
+        <p>꽉 막힌 하수도, 배수구 역류, 싱크대 뚫음 완벽 마스터</p>
+    </header>
+    
+    <main class="container">
+        
+        <div class="top-guide-banner">
+            <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1000&q=80" alt="설비 마스터 작업 전경" class="bg-img">
+            <div class="content-inner">
+                <div class="banner-title-box">
+                    <h3>배관 설비 기술 마스터 센터</h3>
+                    <p>못 뚫으면 0원! 정직한 양심 정찰제 시공</p>
+                </div>
+                <div class="work-tags-container">
+                    <div class="work-tag-row">
+                        <i class="fa-solid fa-soap"></i>
+                        <div class="tag-text">
+                            <strong>하수구 막힘 뚫음</strong>
+                            <span>싱크대 역류 · 화장실 배수구 · 유지방 스케일링</span>
+                        </div>
+                    </div>
+                    <div class="work-tag-row">
+                        <i class="fa-solid fa-droplet-slash"></i>
+                        <div class="tag-text">
+                            <strong>첨단 정밀 누수탐지</strong>
+                            <span>미세 누수 진단 · 첨단 청음 탐지 · 배관 교체 공사</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="banner-footer-box">
+                    <a href="tel:01077143650" class="emergency-badge">
+                        <i class="fa-solid fa-phone-volume"></i> 24시 긴급 출동 즉시 연결
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <article class="card">
+            <h2><i class="fa-solid fa-screwdriver-wrench"></i> 강남구 하수도 배수구 싱크대 막힘 원인과 확실한 해결책</h2>
+            <div class="description-text">
+                <p>안녕하세요! <b>강남구</b> 지역에서 발생하는 골치 아픈 배관 트러블을 속 시원하게 해결해 드리는 **강남구 하수도 배관 막힘 뻥 뚫는 업체** ‘뻥뚫어 마스터’입니다. 싱크대 역류나 화장실 배수구 물 넘침은 누수로 이어지기 쉬워 빠른 대처가 필수적입니다.</p>
+                <p>강남구 지역에서 가장 빈번히 경험하시는 싱크대 막힘의 주원인은 유지방 슬러지입니다. 주방 배수구를 통해 내려간 기름 성분들이 배관 내부에서 응고되면서 딱딱한 기름 덩어리를 생성하게 되고, 음식물 찌꺼기가 결착되면서 통수를 가로막게 됩니다.</p>
+                
+                <div class="info-feature-box">
+                    <ul>
+                        <li><i class="fa-solid fa-check"></i> 하수도 메인관 고압세척</li>
+                        <li><i class="fa-solid fa-check"></i> 배수구 역류 청소</li>
+                        <li><i class="fa-solid fa-check"></i> 싱크대 유지방 스케일링</li>
+                        <li><i class="fa-solid fa-check"></i> 24시 긴급 야간 출동</li>
+                    </ul>
+                </div>
+    
+                <p>저희 **강남구 하수도 배관 막힘 뻥 뚫는 업체**는 초고화질 배관 내시경 카메라를 진입시켜 원인 구간을 정밀하게 탐지합니다. 초강력 플렉스 샤프트 및 하수도 고압세척 공법을 적용하여 문제를 근본적으로 해결합니다.</p>
+                
+                <div class="hashtag-container">
+                    <span>#강남구하수도배관막힘</span> <span>#강남구하수구막힘</span> <span>#강남구배수구뚫음</span> <span>#강남구싱크대막힘</span> <span>#강남구24시출동</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- 네이버 지도 섹션 (정적 링크 연결) -->
+        <section class="card">
+            <h2><i class="fa-solid fa-map-location-dot"></i> 24시 강남구 네이버 지도 출동 서비스</h2>
+            <div class="map-wrapper">
+                <div style="display:flex; flex-direction:column; justify-content:center; align-items:center; background:#edf2f7; padding:30px 20px; text-align:center; border-radius:8px;">
+                    <i class="fa-solid fa-map-location-dot" style="font-size:3rem; color:#03cf5d; margin-bottom:15px;"></i>
+                    <div style="font-weight:bold; font-size:1.2rem; margin-bottom:8px;">[네이버 지도] 강남구 긴급 출동 위치 확인</div>
+                    <p style="font-size:0.95rem; color:#4a5568; margin-bottom:20px;">강남구 관할 담당 기사가 30분 이내 도착할 수 있도록 최단 거리로 출동합니다.</p>
+                    <a href="https://map.naver.com/v5/search/%EA%B0%95%EB%82%A8%EA%B5%AC%20%ED%95%98%EC%8A%B5%EA%B5%AC%EB%A7%89%ED%9E%98" target="_blank" rel="noopener noreferrer" style="background:#03cf5d; color:white; font-weight:bold; padding:12px 24px; border-radius:50px; text-decoration:none;">
+                        네이버 지도로 강남구 출동 경로 확인하기
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 실시간 문자 접수 폼 -->
+        <section class="card">
+            <h2><i class="fa-solid fa-paper-plane"></i> 30초 간편 실시간 출동 및 문자 접수</h2>
+            <form id="quickSmsForm" onsubmit="sendSmsMessage(event)">
+                <div class="sms-form-group">
+                    <label for="cusName">성함 또는 현장명<span>*</span></label>
+                    <input type="text" id="cusName" class="sms-input" required placeholder="예: 홍길동 / 빌라">
+                </div>
+                <div class="sms-form-group">
+                    <label for="cusPhone">연락처<span>*</span></label>
+                    <input type="tel" id="cusPhone" class="sms-input" required placeholder="예: 010-1234-5678">
+                </div>
+                <div class="sms-form-group">
+                    <label for="cusAddress">출동 주소(현장 위치)<span>*</span></label>
+                    <input type="text" id="cusAddress" class="sms-input" required placeholder="예: 강남구 역삼동 상세주소">
+                </div>
+                <div class="sms-form-group">
+                    <label for="cusContent">막힘 증상<span>*</span></label>
+                    <textarea id="cusContent" class="sms-textarea" required placeholder="예: 싱크대 역류"></textarea>
+                </div>
+                <div class="privacy-box">
+                    <input type="checkbox" id="privacyAgree" required>
+                    <label for="privacyAgree">(필수) 개인정보 수집 및 이용 동의</label>
+                </div>
+                <button type="submit" class="btn-submit-sms"><i class="fa-solid fa-comment-sms"></i> 출동 문자 신청하기</button>
+            </form>
+        </section>
+        
+    </main>
+
+    <div class="sticky-phone-bar">
+        <div>강남구 뻥뚫어 마스터 : <b>010-7714-3650</b></div>
+        <div class="sticky-btn-group">
+            <a href="tel:010-7714-3650" class="sticky-call">전화 연결</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 강남구 하수도 배수구 싱크대 막힘 해결 마스터 Center. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        function sendSmsMessage(event) {
+            event.preventDefault();
+            const name = document.getElementById('cusName').value.trim();
+            const phone = document.getElementById('cusPhone').value.trim();
+            const address = document.getElementById('cusAddress').value.trim();
+            const content = document.getElementById('cusContent').value.trim();
+            
+            const targetNumber = "01077143650";
+            const smsBody = `[출동신청]\n이름: ${name}\n연락처: ${phone}\n주소: ${address}\n내용: ${content}`;
+            const encodedBody = encodeURIComponent(smsBody);
+            
+            window.location.href = `sms:${targetNumber}?body=${encodedBody}`;
+        }
+    </script>
+</body>
+</html>
+
+
